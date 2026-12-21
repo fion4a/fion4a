@@ -1,88 +1,75 @@
-<!-- Banner gelombang atas (capsule-render) -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=NAMA_TAMPILAN&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Web%20%7C%20Design%20%7C%20Interactive&descSize=16&descAlignY=58&descColor=a0a0c0" />
+<img width="100%" src="./banner.svg" alt="Fiona Adetha — Freedom, Victory, Repeat" />
 
-<!-- Teks ngetik sendiri (readme-typing-svg). Pisah kalimat pakai ; -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=600&lines=Bikin+web+kecil+yang+kepakai;Menu+QR+%2B+order+WhatsApp+buat+UMKM;Belajar+terus%2C+posting+prosesnya" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=21&duration=2600&pause=900&color=FF1E1E&center=true&vCenter=true&width=640&lines=FREEDOM.+VICTORY.+REPEAT.;ENTJ+3w4+%7C+3-8-5+%7C+sp%2Fsx;Building+systems%2C+not+just+screens" alt="Freedom. Victory. Repeat." />
 </p>
 
-<!-- Badge sosmed (shields.io) -->
 <p align="center">
-  <a href="LINK_INSTAGRAM"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="LINK_THREADS"><img src="https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white" alt="Threads" /></a>
-  <a href="https://github.com/USERNAME_GITHUB"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <img src="https://img.shields.io/badge/Indonesia-green?style=for-the-badge" alt="Indonesia" />
+  <a href="https://www.instagram.com/fionaa.ap/"><img src="https://img.shields.io/badge/Instagram-C40000?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.threads.com/@fionaa.ap"><img src="https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white" alt="Threads" /></a>
+  <a href="https://github.com/fion4a"><img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <img src="https://img.shields.io/badge/Indonesia-111111?style=for-the-badge" alt="Indonesia" />
 </p>
 
 ---
 
-## About Me
+## 01 / ABOUT
 
 ```js
-const me = {
-  name: "NAMA_TAMPILAN",
-  role: ["Web Builder", "Visual Designer"],
-  currentlyBuilding: "Website menu QR + WhatsApp buat UMKM",
-  focus: "Web kecil, cepat dibuka, gampang dipakai",
-  tools: ["HTML", "CSS", "JavaScript"],
+const fiona = {
+  name: "Fiona Adetha Putri",
+  type: "ENTJ 3w4 · tritype 3-8-5 · sp/sx",
+  drive: "Kebebasan. Kemenangan tanpa henti.",
+  building: ["web systems", "interactive visual", "tools that solve real problems"],
+  rule: "Bebas bergerak. Menang. Ulangi.",
 };
 ```
 
 ---
 
-## Tech Stack & Tools
+## 02 / SELECTED WORK
+
+| Project | What it is | Stack | Status |
+| --- | --- | --- | --- |
+| **sks-app** | Sistem manajemen digital & galeri karya ekstrakurikuler seni — galeri 3 divisi, presensi, kas, persuratan, multi-role dashboard. | `Laravel` `Blade` `PHP` | WIP · Private |
+| **Typology-Lab** | Lab eksplorasi tipologi kepribadian — tes, kartu tipe, dan visual interaktif. | `HTML` `CSS` `JavaScript` | WIP · Private |
+
+<sub>Repo masih private. Public showcase menyusul.</sub>
+
+---
+
+## 03 / ARSENAL
 
 <p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=FF1E1E" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3&logoColor=FF1E1E" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=FF1E1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/PHP-111111?style=for-the-badge&logo=php&logoColor=FF1E1E" alt="PHP" />
+  <img src="https://img.shields.io/badge/Laravel-C40000?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
+  <img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=FF1E1E" alt="Git" />
 </p>
 
 ---
 
-## Featured Projects
-
-| Project | Deskripsi | Stack |
-| --- | --- | --- |
-| **[Seger Ngemil](LINK_PROJECT_1)** | Demo menu QR + order lewat WhatsApp buat kafe kecil. | `HTML` `CSS` `JavaScript` |
-| **[Kartu Kepribadian MBTI](LINK_PROJECT_2)** | Card interaktif yang bisa digeser dan diklik. | `HTML` `CSS` `JavaScript` |
-| **[Project 3](LINK_PROJECT_3)** | Tulis satu kalimat: masalah apa yang diselesaikan. | `Stack` |
-
----
-
-## GitHub Stats
-
-<!--
-  OPSIONAL. Kalau repo publikmu masih sedikit, hapus bagian ini dulu.
-  Stats kosong malah bikin profil kelihatan sepi.
--->
+## 04 / STATS
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=USERNAME_GITHUB&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME_GITHUB&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fion4a&show_icons=true&count_private=true&hide_border=true&bg_color=0a0a0a&title_color=ff1e1e&text_color=ffffff&icon_color=ff1e1e" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fion4a&layout=compact&hide_border=true&bg_color=0a0a0a&title_color=ff1e1e&text_color=ffffff" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=USERNAME_GITHUB&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=fion4a&hide_border=true&background=0a0a0a&ring=ff1e1e&fire=ff1e1e&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ff1e1e&sideLabels=aaaaaa&dates=888888" alt="GitHub Streak" />
 </p>
 
 ---
 
-## Currently Exploring
-
-- Bikin website UMKM yang langsung kepakai buat jualan
-- Animasi web interaktif yang ringan di HP
-- Nulis proses belajar biar nggak hilang begitu aja
-
----
-
-## Let's Connect
+> **Bebas bergerak. Menang tanpa henti. Ulangi.**
 
 <p align="center">
-  <a href="LINK_INSTAGRAM"><img src="https://img.shields.io/badge/DM%20di%20Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.instagram.com/fionaa.ap/">Instagram</a> ·
+  <a href="https://www.threads.com/@fionaa.ap">Threads</a> ·
+  <a href="https://github.com/fion4a">GitHub</a>
 </p>
 
-<!-- Banner gelombang bawah -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,45:2d0000,100:c40000&height=110&section=footer" alt="" />
