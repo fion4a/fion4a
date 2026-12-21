@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Fiona Adetha — Freedom, Victory, Repeat">
+  <rect width="1200" height="360" fill="#050505"/>
+  <!-- red diagonal field, right side -->
+  <polygon points="880,0 1200,0 1200,360 1040,360" fill="#c40000"/>
+  <polygon points="850,0 880,0 1040,360 1010,360" fill="#ff1e1e"/>
+  <!-- oversized ghost letter -->
+  <text x="905" y="330" font-family="Arial Black, Impact, sans-serif" font-size="340" font-weight="900" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="3">F</text>
+  <!-- small mono metadata, top-left -->
+  <text x="56" y="58" font-family="Courier New, monospace" font-size="19" letter-spacing="4" fill="#ff1e1e">ENTJ 3W4 — 3-8-5</text>
+  <rect x="56" y="76" width="14" height="14" fill="#ff1e1e">
+    <animate attributeName="opacity" values="1;0.15;1" dur="1.6s" repeatCount="indefinite"/>
+  </rect>
+  <text x="82" y="89" font-family="Courier New, monospace" font-size="16" letter-spacing="3" fill="#9a9a9a">SYSTEMS / WEB / VISUAL</text>
+  <!-- name, red offset layer behind white -->
+  <text x="62" y="196" font-family="Arial Black, Impact, sans-serif" font-size="104" font-weight="900" letter-spacing="2" fill="none" stroke="#ff1e1e" stroke-width="2">FIONA</text>
+  <text x="54" y="188" font-family="Arial Black, Impact, sans-serif" font-size="104" font-weight="900" letter-spacing="2" fill="#ffffff">FIONA</text>
+  <text x="62" y="292" font-family="Arial Black, Impact, sans-serif" font-size="104" font-weight="900" letter-spacing="2" fill="none" stroke="#ff1e1e" stroke-width="2">ADETHA</text>
+  <text x="54" y="284" font-family="Arial Black, Impact, sans-serif" font-size="104" font-weight="900" letter-spacing="2" fill="#ffffff">ADETHA</text>
+  <!-- animated red rule -->
+  <rect x="56" y="312" height="6" fill="#ff1e1e">
+    <animate attributeName="width" values="0;520;520" keyTimes="0;0.45;1" dur="3.2s" repeatCount="indefinite"/>
+  </rect>
+  <text x="592" y="324" font-family="Courier New, monospace" font-size="17" letter-spacing="3" fill="#ffffff">FREEDOM / VICTORY / REPEAT</text>
+</svg>
