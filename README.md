@@ -54,7 +54,7 @@ const fiona = {
 ## 04 / STATS
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fion4a&show_icons=true&count_private=true&hide_border=true&bg_color=0a0a0a&title_color=ff1e1e&text_color=ffffff&icon_color=ff1e1e" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fion4a&show_icons=true&count_private=true&hide_rank=true&hide=stars,prs,issues,contribs&hide_border=true&bg_color=0a0a0a&title_color=ff1e1e&text_color=ffffff&icon_color=ff1e1e" alt="GitHub Stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fion4a&layout=compact&hide_border=true&bg_color=0a0a0a&title_color=ff1e1e&text_color=ffffff" alt="Top Languages" />
 </p>
 
