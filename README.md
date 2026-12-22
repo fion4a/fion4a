@@ -70,12 +70,10 @@ const fiona = {
 
 ---
 
-> **Bebas bergerak. Menang tanpa henti. Ulangi.**
-
 <p align="center">
   <a href="https://www.instagram.com/fionaa.ap/">Instagram</a> ·
   <a href="https://www.threads.com/@fionaa.ap">Threads</a> ·
   <a href="https://github.com/fion4a">GitHub</a>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,45:2d0000,100:c40000&height=110&section=footer" alt="" />
+<img width="100%" src="./footer-b-final.svg" alt="Lanjut ngoding. Repo berikutnya lagi dikejar." />
