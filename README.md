@@ -19,8 +19,9 @@
 const fiona = {
   name: "Fiona Adetha Putri",
   type: "ENTJ 3w4 · tritype 3-8-5 · sp/sx",
-  drive: "Kebebasan. Kemenangan tanpa henti.",
-  building: ["web systems", "interactive visual", "tools that solve real problems"],
+  focus: "web systems & interactive visual",
+  building: ["sks-app", "kartu kepribadian 3D", "visual interaktif"],
+  stack: ["Laravel", "PHP", "JavaScript", "Three.js"],
   rule: "Bebas bergerak. Menang. Ulangi.",
 };
 ```
@@ -31,10 +32,11 @@ const fiona = {
 
 | Project | What it is | Stack | Status |
 | --- | --- | --- | --- |
-| **sks-app** | Sistem manajemen digital & galeri karya ekstrakurikuler seni — galeri 3 divisi, presensi, kas, persuratan, multi-role dashboard. | `Laravel` `Blade` `PHP` | WIP · Private |
+| **[MBTI Card](https://github.com/fion4a/MBTI-card---fionaa.ap)** | Kartu kepribadian 3D bertema laut — bisa digeser, dibalik, dan dijelajahi. Empat kelompok tipe: Analis, Diplomat, Penjaga, Penjelajah. | `HTML` `CSS` `JavaScript` `Three.js` | **Public** |
+| **sks-app** | Sistem manajemen digital & galeri karya ekstrakurikuler seni — galeri 3 divisi, presensi, kas, persuratan, multi-role dashboard. | `Laravel` `Blade` `PHP` `MySQL` | WIP · Private |
 | **Typology-Lab** | Lab eksplorasi tipologi kepribadian — tes, kartu tipe, dan visual interaktif. | `HTML` `CSS` `JavaScript` | WIP · Private |
 
-<sub>Repo masih private. Public showcase menyusul.</sub>
+<sub>Satu repo sudah publik dan bisa diklik. Showcase berikutnya menyusul.</sub>
 
 ---
 
@@ -44,10 +46,14 @@ const fiona = {
   <img src="https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=FF1E1E" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3&logoColor=FF1E1E" alt="CSS3" />
   <img src="https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=FF1E1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Three.js-111111?style=for-the-badge&logo=threedotjs&logoColor=FF1E1E" alt="Three.js" />
   <img src="https://img.shields.io/badge/PHP-111111?style=for-the-badge&logo=php&logoColor=FF1E1E" alt="PHP" />
   <img src="https://img.shields.io/badge/Laravel-C40000?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
+  <img src="https://img.shields.io/badge/MySQL-111111?style=for-the-badge&logo=mysql&logoColor=FF1E1E" alt="MySQL" />
   <img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=FF1E1E" alt="Git" />
 </p>
+
+<sub>JUGA PERNAH PAKAI — LARAGON · JAVA (NETBEANS) · REACT</sub>
 
 ---
 
