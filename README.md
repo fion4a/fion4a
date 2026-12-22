@@ -71,9 +71,11 @@ const fiona = {
 ---
 
 <p align="center">
-  <a href="https://www.instagram.com/fionaa.ap/">Instagram</a> ·
-  <a href="https://www.threads.com/@fionaa.ap">Threads</a> ·
-  <a href="https://github.com/fion4a">GitHub</a>
+  <a href="https://www.instagram.com/fionaa.ap/"><img width="30" src="https://cdn.simpleicons.org/instagram/ff1e1e" alt="Instagram" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.threads.com/@fionaa.ap"><img width="30" src="https://cdn.simpleicons.org/threads/ff1e1e" alt="Threads" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/fion4a"><img width="30" src="https://cdn.simpleicons.org/github/ff1e1e" alt="GitHub" /></a>
 </p>
 
 <img width="100%" src="./footer-b-final.svg" alt="Lanjut ngoding. Repo berikutnya lagi dikejar." />
