@@ -22,7 +22,7 @@ const fiona = {
   focus: "web systems & interactive visual",
   building: ["sks-app", "Typology-Lab", "visual interaktif"],
   stack: ["Laravel", "PHP", "JavaScript", "Three.js"],
-  rule: "Bebas bergerak. Menang. Ulangi.",
+  rule: "Bebas bergerak. Menang. Ulangi."
 };
 ```
 
