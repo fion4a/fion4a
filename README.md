@@ -34,7 +34,7 @@ const fiona = {
 | --- | --- | --- | --- |
 | **[MBTI Card](https://github.com/fion4a/MBTI-card---fionaa.ap)** | Kartu kepribadian 3D bertema laut — bisa digeser, dibalik, dan dijelajahi. Empat kelompok tipe: Analis, Diplomat, Penjaga, Penjelajah. | `HTML` `CSS` `JavaScript` `Three.js` | **Public** |
 | **sks-app** | Sistem manajemen digital & galeri karya ekstrakurikuler seni — galeri 3 divisi, presensi, kas, persuratan, multi-role dashboard. | `Laravel` `Blade` `PHP` `MySQL` | WIP · Private |
-| **Typology-Lab** | Lab eksplorasi tipologi kepribadian — tes, kartu tipe, dan visual interaktif. | `HTML` `CSS` `JavaScript` | WIP · Private |
+| **Typology-Lab** | Lab eksplorasi tipologi kepribadian — tes, dan visual interaktif. | `HTML` `CSS` `JavaScript` | WIP · Private |
 
 <sub>Satu repo sudah publik dan bisa diklik. Showcase berikutnya menyusul.</sub>
 
