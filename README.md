@@ -20,7 +20,7 @@ const fiona = {
   name: "Fiona Adetha Putri",
   type: "ENTJ 3w4 · tritype 3-8-5 · sp/sx",
   focus: "web systems & interactive visual",
-  building: ["sks-app", "kartu kepribadian 3D", "visual interaktif"],
+  building: ["sks-app", "Typology-Lab", "visual interaktif"],
   stack: ["Laravel", "PHP", "JavaScript", "Three.js"],
   rule: "Bebas bergerak. Menang. Ulangi.",
 };
